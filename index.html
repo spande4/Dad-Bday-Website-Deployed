@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Dad</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="accent-bar"></div>
+
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-date" id="header-date"></div>
+      <div class="header-title-row">
+        <h1 class="site-title">Happy Birthday, Dad</h1>
+        <span class="site-subtitle">— your daily brief</span>
+      </div>
+      <hr class="header-rule" />
+    </header>
+
+    <!-- Main Two-Column News Grid -->
+    <main class="news-grid">
+
+      <!-- Tech & Business -->
+      <section class="news-column" id="section-tech">
+        <div class="section-header">
+          <span class="section-badge badge-tech">Tech &amp; Business</span>
+          <button class="refresh-btn" onclick="loadTechNews()">Refresh</button>
+        </div>
+        <div class="article-list" id="tech-articles">
+          <div class="skeleton-loader">
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-body"></div>
+            <div class="skeleton skeleton-tag"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-body"></div>
+            <div class="skeleton skeleton-tag"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-body"></div>
+            <div class="skeleton skeleton-tag"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- India & Politics -->
+      <section class="news-column" id="section-india">
+        <div class="section-header">
+          <span class="section-badge badge-india">India &amp; Politics</span>
+          <button class="refresh-btn" onclick="loadIndiaNews()">Refresh</button>
+        </div>
+        <div class="article-list" id="india-articles">
+          <div class="skeleton-loader">
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-body"></div>
+            <div class="skeleton skeleton-tag"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-body"></div>
+            <div class="skeleton skeleton-tag"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-body"></div>
+            <div class="skeleton skeleton-tag"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sports Section -->
+    <section class="sports-section">
+      <div class="sports-section-header">
+        <h2 class="sports-section-title">Scores &amp; Stats</h2>
+        <hr class="sports-rule" />
+      </div>
+
+      <div class="sports-grid">
+
+        <!-- Cricket -->
+        <div class="sports-card" id="card-cricket">
+          <div class="sports-card-header">
+            <span class="section-badge badge-cricket">Cricket</span>
+            <button class="refresh-btn" onclick="loadCricket()">Refresh</button>
+          </div>
+          <div class="sports-content" id="cricket-content">
+            <div class="skeleton-loader">
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-body"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Warriors / Steph Curry -->
+        <div class="sports-card" id="card-warriors">
+          <div class="sports-card-header">
+            <span class="section-badge badge-warriors">Golden State Warriors</span>
+            <button class="refresh-btn" onclick="loadWarriors()">Refresh</button>
+          </div>
+          <div class="sports-content" id="warriors-content">
+            <div class="skeleton-loader">
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-body"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nuggets -->
+        <div class="sports-card" id="card-nuggets">
+          <div class="sports-card-header">
+            <span class="section-badge badge-nuggets">Denver Nuggets</span>
+            <button class="refresh-btn" onclick="loadNuggets()">Refresh</button>
+          </div>
+          <div class="sports-content" id="nuggets-content">
+            <div class="skeleton-loader">
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-body"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>Made with love for Dad's birthday &middot; <span id="footer-date"></span></p>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
